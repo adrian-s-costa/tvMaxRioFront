@@ -26,7 +26,7 @@ function App() {
         <div className="w-full h-[45rem] bg-[url(https://res.cloudinary.com/dmo7nzytn/image/upload/v1755655252/b9c740d1d10c247dc76958a892f54d110022ab2d_zrncwn.jpg)] bg-cover bg-center relative">
           <div className="absolute inset-0 bg-gradient-to-t from-[#141414] via-transparent to-[#141414]"></div>
           <div className='absolute top-[350px] left-[128px] w-[592px] h-[135px] mb-[19px]'>
-            <h1 className='text-[58px] text-[#BC0000]'>TV AO VIVO</h1>
+            <h1 className='text-[58px] text-[#BC0000] italic'>TV AO VIVO</h1>
             <h2 className='text-[18px] text-[#999999] '>
               Bem-vindo ao TV MAX Rio! Nosso canal é dedicado a levar até você o melhor conteúdo sobre a cidade maravilhosa e seu incrível estilo de vida. Aqui você encontra notícias locais, cultura, turismo, esportes, eventos e muito mais, tudo com uma pegada dinâmica e atualizada.  
             </h2>
